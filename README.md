@@ -125,3 +125,31 @@ const abhijeet = {
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=120&section=footer&animation=twinkling" width="100%"/>
 
 </div>
+
+<!--
+  NOTE: If any GitHub Stats / Top Languages / Trophies cards above show as
+  broken images, this is NOT a bug in this README. The public instances
+  (github-readme-stats.vercel.app and github-profile-trophy.vercel.app)
+  are shared by millions of GitHub profiles and frequently hit GitHub's
+  API rate limit, causing temporary image failures.
+
+  FIX 1 (quick): Wait a few minutes to a few hours and refresh — the
+  shared rate limit resets periodically and the images usually reappear
+  on their own. No changes needed.
+
+  FIX 2 (permanent): Self-host your own free instance on Vercel so you
+  stop sharing quota with everyone else:
+    1. Fork https://github.com/anuraghazra/github-readme-stats
+    2. Deploy it to Vercel (free tier) -> you'll get a URL like
+       https://your-stats.vercel.app
+    3. Do the same for https://github.com/ryo-ma/github-profile-trophy
+       -> https://your-trophies.vercel.app
+    4. In this README, replace every occurrence of:
+         github-readme-stats.vercel.app   -> your-stats.vercel.app
+         github-profile-trophy.vercel.app -> your-trophies.vercel.app
+       (leave all query params like ?username=abhip83&theme=nord... as is)
+
+  Streak stats (streak-stats.demolab.com) and the activity graph run on
+  separate services with their own quotas, so they are less likely to
+  be affected.
+-->
