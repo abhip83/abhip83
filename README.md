@@ -26,7 +26,7 @@ const abhijeet = {
   title: "AI Engineer",
   stack: {
     languages: ["Python", "SQL"],
-    backend: ["FastAPI", "REST APIs"],
+    backend: ["Python", "FastAPI", "REST APIs"],
     cloud: ["AWS", "GCP", "Azure"],
     ai: ["LLMs", "LangChain", "LangGraph", "Vector Databases"],
   },
