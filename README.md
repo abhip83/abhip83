@@ -1,155 +1,135 @@
-<div align="center">
+# Hi, I'm Abhijeet Patange 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=220&section=header&text=Abhijeet&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=AI%20Engineer&descAlignY=55&descSize=20" width="100%"/>
+### GenAI Engineer | Agentic AI | RAG
 
-<a href="https://github.com/abhip83">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=AI+Engineer;Building+with+LLMs+%2B+LangChain+%2B+LangGraph;FastAPI+%7C+REST+APIs+%7C+Vector+Databases;AWS+%7C+GCP+%7C+Azure" alt="Typing SVG" />
-</a>
+I build AI-powered applications using Large Language Models, Retrieval-Augmented Generation, AI agents, and Python-based backend technologies.
 
-<br/>
-
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-7DD3FC?style=for-the-badge&logo=github&logoColor=black)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=abhip83&color=7dd3fc&style=flat-square&label=Profile+Views)
-![Followers](https://img.shields.io/github/followers/abhip83?color=7dd3fc&style=flat-square&label=Followers)
-
-</div>
+My focus is on developing practical AI solutions that combine intelligent retrieval, automation, and scalable application architecture.
 
 ---
 
-## 🧠 Who I Am
+## 🚀 What I Work On
 
-```typescript
-const abhijeet = {
-  title: "AI Engineer",
-  stack: {
-    languages: ["Python", "SQL"],
-    backend: ["Python", "FastAPI", "REST APIs"],
-    cloud: ["AWS", "GCP", "Azure"],
-    ai: ["LLMs", "LangChain", "LangGraph", "Vector Databases"],
-  },
-  launchedProjects: ["Handler — AI-powered email triage tool"],
-  certifications: [],
-  status: "Building intelligent, agentic AI systems",
-  openTo: "New opportunities as an AI Engineer",
-};
-```
-
----
-
-## 🚀 Featured Projects
-
-### 📬 Handler
-> An AI-powered email triage tool
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=abhip83&repo=Handler&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&icon_color=7dd3fc" alt="Handler repo card"/>
-</div>
-
-| Layer | Technology |
-|---|---|
-| Language | Python |
-| Backend | FastAPI, REST APIs |
-| AI | LLMs, LangChain, LangGraph |
-| Data | Vector Databases |
-| Cloud | AWS / GCP / Azure |
-
-🔗 [Code](https://github.com/abhip83/Handler)
+- **Generative AI:** LLM applications, prompt engineering, and structured outputs
+- **Agentic AI:** AI agents, tool calling, and workflow orchestration
+- **RAG Systems:** Document ingestion, embeddings, semantic search, and retrieval pipelines
+- **Backend Development:** Python, FastAPI, REST APIs, and SQL
+- **Vector Databases:** FAISS, Chroma, Pinecone, and Qdrant
+- **Cloud & Deployment:** AWS, Azure, GCP, and Docker
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**
+**Languages & Backend**
 
-![Python](https://skillicons.dev/icons?i=py)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-**Backend**
+**Generative AI & Frameworks**
 
-![FastAPI](https://skillicons.dev/icons?i=fastapi)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
 
-**Cloud**
+**Databases & Cloud**
 
-![AWS, GCP, Azure](https://skillicons.dev/icons?i=aws,gcp,azure)
+![FAISS](https://img.shields.io/badge/FAISS-00599C?style=for-the-badge)
+![Pinecone](https://img.shields.io/badge/Pinecone-00A98F?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-**AI / LLM Tooling**
+**Development Tools**
 
-![LLMs](https://img.shields.io/badge/LLMs-7DD3FC?style=for-the-badge&logo=openai&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-7DD3FC?style=for-the-badge&logo=langchain&logoColor=black)
-![LangGraph](https://img.shields.io/badge/LangGraph-7DD3FC?style=for-the-badge&logo=graphql&logoColor=black)
-![Vector Databases](https://img.shields.io/badge/Vector%20Databases-7DD3FC?style=for-the-badge&logo=databricks&logoColor=black)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=abhip83&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&icon_color=7dd3fc&hide_border=false" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhip83&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&hide_border=false" alt="Top Languages" height="165"/>
-
-<img src="https://streak-stats.demolab.com?user=abhip83&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub Streak"/>
-
-</div>
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=abhip83&theme=nord&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies"/>
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhip83&theme=nord&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&hide_border=true" alt="Contribution Graph"/>
-
-</div>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 🔗 Connect With Me
+## 💡 Featured Projects
+
+### 1. 📬 Handler — AI-Powered Email Operations
+
+An AI-powered email operations platform designed for logistics workflows. It focuses on categorizing incoming emails such as quote requests, shipment status updates, booking requests, and document requests.
+
+**Technologies:** Python, FastAPI, LLMs, LangChain, LangGraph
+
+🔗 [View Repository](https://github.com/abhip83/Handler)
+
+### 2. 🧠 RAG-Based AI Knowledge Assistant
+
+A document-oriented knowledge assistant built around ingestion, embeddings, retrieval, and LLM-based responses.
+
+**Technologies:** Python, RAG, Embeddings, Vector Search, LLMs
+
+🔗 [View Repository](https://github.com/abhip83/RAG-Based-AI-Knowledge-Assistant)
+
+### 3. 📄 Financial Document Management
+
+A FastAPI-based application for managing financial documents, authentication, metadata search, and RAG-based document retrieval.
+
+**Technologies:** Python, FastAPI, SQLite, Qdrant, JWT, RAG
+
+🔗 [View Repository](https://github.com/abhip83/FastAPI-Financial-Document-Management)
+
+### 4. 🔎 RAG with LangChain, Ollama & FAISS
+
+A local document question-answering application using retrieval and locally hosted language models.
+
+**Technologies:** LangChain, Ollama, FAISS, PyMuPDF
+
+🔗 [View Repository](https://github.com/abhip83/RAG-with-LangChain-Ollama-and-FAISS)
+
+### 5. 🎥 Multimodal AI Toolkit
+
+An AI toolkit exploring audio/video transcription, speaker diarization, content analysis, and prompt experimentation.
+
+**Technologies:** Python, Gemini, Ollama, Multimodal AI
+
+🔗 [View Repository](https://github.com/abhip83/Multimodal-AI-Toolkit)
+
+---
+
+## 🎯 Current Focus
+
+- Building practical Agentic AI applications
+- Exploring advanced RAG architectures and retrieval optimization
+- Developing LLM-powered backend systems
+- Improving AI application evaluation and reliability
+- Exploring scalable AI deployment patterns
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-[![X (Twitter)](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=7dd3fc)](https://x.com/Abhijee12159168)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=abhip83&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhip83&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+<img src="https://streak-stats.demolab.com?user=abhip83&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in collaborating on projects involving Generative AI, Agentic AI, RAG systems, and intelligent automation.
+
+- 💻 [GitHub Profile](https://github.com/abhip83)
+
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=120&section=footer&animation=twinkling" width="100%"/>
+### "Building intelligent systems, one solution at a time." 🚀
+
+![Profile Views](https://komarev.com/ghpvc/?username=abhip83&style=flat-square&color=blue)
 
 </div>
-
-<!--
-  NOTE: If any GitHub Stats / Top Languages / Trophies cards above show as
-  broken images, this is NOT a bug in this README. The public instances
-  (github-readme-stats.vercel.app and github-profile-trophy.vercel.app)
-  are shared by millions of GitHub profiles and frequently hit GitHub's
-  API rate limit, causing temporary image failures.
-
-  FIX 1 (quick): Wait a few minutes to a few hours and refresh — the
-  shared rate limit resets periodically and the images usually reappear
-  on their own. No changes needed.
-
-  FIX 2 (permanent): Self-host your own free instance on Vercel so you
-  stop sharing quota with everyone else:
-    1. Fork https://github.com/anuraghazra/github-readme-stats
-    2. Deploy it to Vercel (free tier) -> you'll get a URL like
-       https://your-stats.vercel.app
-    3. Do the same for https://github.com/ryo-ma/github-profile-trophy
-       -> https://your-trophies.vercel.app
-    4. In this README, replace every occurrence of:
-         github-readme-stats.vercel.app   -> your-stats.vercel.app
-         github-profile-trophy.vercel.app -> your-trophies.vercel.app
-       (leave all query params like ?username=abhip83&theme=nord... as is)
-
-  Streak stats (streak-stats.demolab.com) and the activity graph run on
-  separate services with their own quotas, so they are less likely to
-  be affected.
--->
